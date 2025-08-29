@@ -70,6 +70,20 @@ The goal of this user story was to explore how PHP manages program flow, includi
   - Function Calls: Functions were discussed as a method for breaking up code into reusable pieces, with the return statement used to output values.
 
 + Review Outcome: The task was completed successfully. All concepts related to control structures in PHP were covered effectively, and understanding of how to manage control flow in PHP was demonstrated.
+```
+
+<?php
+
+$age = 20;
+
+if ($age >= 18) {
+    echo "Bạn đủ tuổi trưởng thành!";
+} else {
+    echo "Bạn chưa đủ tuổi trưởng thành.";
+}
+?>
+```
+
 
 ## User Story 3:
 
