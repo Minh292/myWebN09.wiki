@@ -4,7 +4,7 @@
 
 OK
 
-# The 2nd Sprint Task:
+# The 2nd Sprint Tasks:
 ## User Story 1: 
 
 php Syntax
