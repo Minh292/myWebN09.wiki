@@ -173,4 +173,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
 
 # Test Environment
-![alt](https://github.com/Minh292/myWebN09/blob/main/images/chuongtrinh.png)
+![alt](https://github.com/Minh292/myWebN09/blob/main/images/IMG_9991.png)
+
+![alt](https://github.com/Minh292/myWebN09/blob/main/images/IMG_9992.png)
+
+![alt](https://github.com/Minh292/myWebN09/blob/main/images/IMG_9993.png)
+
+
+![alt](https://github.com/Minh292/myWebN09/blob/main/images/IMG_9994.png)
+
