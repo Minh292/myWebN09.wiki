@@ -123,3 +123,7 @@ This user story emphasized the role of PHP in the broader context of web applica
   - Frameworks: Tools like Laravel make PHP development even more efficient by offering features like routing, middleware, and ORM (Eloquent).
 
 + Review Outcome: This user story was successfully completed. PHP's role in web development was clearly understood, including its ability to create dynamic pages, interact with databases, and manage sessions.
+
+
+# Test Environment
+![alt](images/chuongtrinh.png)
