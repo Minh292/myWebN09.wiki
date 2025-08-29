@@ -103,6 +103,30 @@ This user story focused on understanding PHP methods, which are essential for st
   _ Calling Methods: Methods are invoked using the object or the class name, depending on whether they are instance or static methods.
 
 + Review Outcome: This user story was completed successfully. The concept of methods, including access modifiers and static methods, was well understood.
+```
+<?php
+class Calculator {
+    
+    public function add($a, $b) {
+        return $a + $b;
+    }
+
+    public function subtract($a, $b) {
+        return $a - $b;
+    }
+}
+
+$calc = new Calculator();
+
+// Gọi phương thức add
+echo "Kết quả cộng: " . $calc->add(5, 3) . "<br>";  
+
+// Gọi phương thức subtract
+echo "Kết quả trừ: " . $calc->subtract(5, 3);  // 
+?>
+
+```
+
 ## User Story 4: 
 
 Php in Web App Development
@@ -123,6 +147,29 @@ This user story emphasized the role of PHP in the broader context of web applica
   - Frameworks: Tools like Laravel make PHP development even more efficient by offering features like routing, middleware, and ORM (Eloquent).
 
 + Review Outcome: This user story was successfully completed. PHP's role in web development was clearly understood, including its ability to create dynamic pages, interact with databases, and manage sessions.
+```
+<?php
+
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    $name = $_POST['name'];
+    $email = $_POST['email'];
+
+    if (empty($name) || empty($email)) {
+        echo "Tên và email là bắt buộc!";
+    } else {
+        echo "Chào " . $name . "! Email của bạn là: " . $email;
+    }
+}
+?>
+
+<!-- Form HTML -->
+<form method="post" action="<?php echo $_SERVER['PHP_SELF'];?>">
+    Tên: <input type="text" name="name"><br>
+    Email: <input type="text" name="email"><br>
+    <input type="submit">
+</form>
+
+```
 
 
 # Test Environment
