@@ -184,7 +184,15 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
 
 # Shrint Meeting 3: ‹ Module & Revien>
+
+Hệ thống quản lý cá nhân
+- đối tượng: bệnh nhân
+             Bác sĩ
+             Hệ thống blockchain
+             Quản trị viên
+
 # User Strong 5: Route
 ## Route Introduction
 Điều khiển / định tuyến bộ điều khiển (Contreller) thực hiện gửi dữ liệu ( Model) ra bộ hiển thị (view)
 # Code
+benhnhancontrolle.php
