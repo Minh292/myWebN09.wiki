@@ -207,6 +207,7 @@ Route → Controller → Model → View
 
 Chức năng: Bệnh nhân cấp quyền truy cập hồ sơ y tế cho bác sĩ
 
+```
 
 namespace App\Http\Controllers;
 
@@ -241,7 +242,7 @@ class PermissionController extends Controller
     }
 }
 
-
+```
 
 
 # User Story 6 : View
@@ -260,8 +261,15 @@ Ví dụ: resources/views/medical/index.blade.php
 
 Ví dụ controller:
 
+```
+
 return view('medical.index', ['records' => $records]);
+
+```
+
 View nhận được biến $records và hiển thị:
+
+```
 
 <h1>Hồ sơ y tế của bạn</h1>
 
@@ -271,9 +279,14 @@ View nhận được biến $records và hiển thị:
         <p>Hash IPFS: {{ $record->ipfs_hash }}</p>
     </div>
 @endforeach
+
+```
+
 4. Tái sử dụng layout
 
 Laravel hỗ trợ layout (master page):
+
+```
 
 <!-- layout.blade.php -->
 <html>
@@ -293,9 +306,14 @@ Laravel hỗ trợ layout (master page):
     <p>Danh sách hồ sơ y tế</p>
     <!-- Hiển thị hồ sơ -->
 @endsection
+
+```
+
 5. Giao tiếp Ajax (nâng cao)
 
 Kết hợp Vue.js hoặc jQuery để làm view động hơn (hiện đại hơn):
+
+```
 
 <button onclick="loadData()">Xem hồ sơ</button>
 <div id="result"></div>
@@ -309,7 +327,12 @@ function loadData() {
         });
 }
 </script>
+
+```
+
 6. Form gửi dữ liệu (POST)
+
+```
 
 <form method="POST" action="{{ route('medical.store') }}">
     @csrf
@@ -317,3 +340,4 @@ function loadData() {
     <input name="ipfs_hash" />
     <button type="submit">Lưu</button>
 </form>
+```
