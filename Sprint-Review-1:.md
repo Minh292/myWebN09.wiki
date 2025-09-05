@@ -182,3 +182,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
 ![alt](https://github.com/Minh292/myWebN09/blob/main/images/IMG_9994.png)
 
+
+# Shrint Meeting 3: ‹ Module & Revien>
+# User Strong 5: Route
+## Route Introduction
+Điều khiển / định tuyến bộ điều khiển (Contreller) thực hiện gửi dữ liệu ( Model) ra bộ hiển thị (view)
+# Code
