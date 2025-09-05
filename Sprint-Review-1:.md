@@ -196,3 +196,77 @@ Hệ thống quản lý cá nhân
 Điều khiển / định tuyến bộ điều khiển (Contreller) thực hiện gửi dữ liệu ( Model) ra bộ hiển thị (view)
 # Code
 benhnhancontrolle.php
+
+# User Story 6 : View
+1. Khái niệm
+
+View là phần giao diện người dùng — nơi hiển thị dữ liệu đã xử lý từ controller.
+
+Trong Laravel, view được viết bằng Blade Template (có cú pháp mở rộng từ HTML + PHP).
+
+2. Cấu trúc thư mục
+
+/resources/views/
+Ví dụ: resources/views/medical/index.blade.php
+
+3. Hiển thị dữ liệu từ controller
+
+Ví dụ controller:
+
+return view('medical.index', ['records' => $records]);
+View nhận được biến $records và hiển thị:
+
+<h1>Hồ sơ y tế của bạn</h1>
+
+@foreach($records as $record)
+    <div>
+        <p>Ngày tạo: {{ $record->created_at }}</p>
+        <p>Hash IPFS: {{ $record->ipfs_hash }}</p>
+    </div>
+@endforeach
+4. Tái sử dụng layout
+
+Laravel hỗ trợ layout (master page):
+
+<!-- layout.blade.php -->
+<html>
+  <body>
+    <header>@yield('header')</header>
+    <main>@yield('content')</main>
+  </body>
+</html>
+<!-- index.blade.php -->
+@extends('layout')
+
+@section('header')
+    <h2>Xin chào, {{ Auth::user()->name }}</h2>
+@endsection
+
+@section('content')
+    <p>Danh sách hồ sơ y tế</p>
+    <!-- Hiển thị hồ sơ -->
+@endsection
+5. Giao tiếp Ajax (nâng cao)
+
+Kết hợp Vue.js hoặc jQuery để làm view động hơn (hiện đại hơn):
+
+<button onclick="loadData()">Xem hồ sơ</button>
+<div id="result"></div>
+
+<script>
+function loadData() {
+    fetch('/api/medical-records')
+        .then(res => res.json())
+        .then(data => {
+            document.getElementById('result').innerText = JSON.stringify(data);
+        });
+}
+</script>
+6. Form gửi dữ liệu (POST)
+
+<form method="POST" action="{{ route('medical.store') }}">
+    @csrf
+    <label>IPFS Hash:</label>
+    <input name="ipfs_hash" />
+    <button type="submit">Lưu</button>
+</form>
