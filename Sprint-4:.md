@@ -11,26 +11,31 @@ Model (Patient Model)
 from flask_sqlalchemy import SQLAlchemy
 from datetime import datetime
 
+# Khởi tạo đối tượng SQLAlchemy
 db = SQLAlchemy()
 
 class Patient(db.Model):
-    __tablename__ = 'patients'
-    
-    patient_id = db.Column(db.Integer, primary_key=True)
-    name = db.Column(db.String(100), nullable=False)
-    birth_date = db.Column(db.Date, nullable=False)
-    medical_history = db.Column(db.Text, nullable=True)
-    created_at = db.Column(db.DateTime, default=datetime.utcnow)
-    
-    def __repr__(self):
-        return f"<Patient {[self.name](http://self.name/)}>"
-    
-    def __init__(self, name, birth_date, medical_history=None):
-        [self.name](http://self.name/) = name
-        self.birth_date = birth_date
-        self.medical_history = medical_history
+    __tablename__ = 'patients'  # Tên bảng trong cơ sở dữ liệu
+    
+    # Các cột trong bảng patients
+    patient_id = db.Column(db.Integer, primary_key=True)  # Khoá chính
+    name = db.Column(db.String(100), nullable=False)  # Tên bệnh nhân
+    birth_date = db.Column(db.Date, nullable=False)  # Ngày sinh
+    medical_history = db.Column(db.Text, nullable=True)  # Tiền sử bệnh lý (có thể null)
+    created_at = db.Column(db.DateTime, default=datetime.utcnow)  # Thời gian tạo bản ghi
+    
+    # Phương thức hiển thị chuỗi đại diện
+    def __repr__(self):
+        return f"<Patient {[self.name](http://self.name/)}>"
+    
+    # Phương thức khởi tạo (Constructor)
+    def __init__(self, name, birth_date, medical_history=None):
+        [self.name](http://self.name/) = name
+        self.birth_date = birth_date
+        self.medical_history = medical_history
 
 ```
+![alt](https://github.com/Minh292/myWebN09/blob/main/images/1209.png)
 
 ## User Story 9: ORM 
 ORM is a programming technique that allows developers to interact with a relational database using object-oriented programming (OOP) principles. Instead of writing raw SQL queries, developers can work with Python classes and objects, and the ORM library will handle the conversion to SQL under the hood.
