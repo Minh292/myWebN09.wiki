@@ -44,6 +44,14 @@ Popular ORM libraries: In Python, SQLAlchemy is a commonly used ORM tool for man
 
  + Example for your system: When working with a Patient model, instead of writing SQL queries like SELECT * FROM patients, you can use the ORM to work with objects like patient.query.all().
 
+class ( Model)- Table (Database) Mapping
+### code 
+```
+php artisan key : generate
+php artisan migrate
+php artisan db: seed 
+```
+
 ## User Story 10: CRUD 
 CRUD operations are the basic functions for interacting with data in a database:
 
