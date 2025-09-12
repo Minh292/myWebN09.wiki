@@ -65,8 +65,10 @@ php artisan make:migration create_patients_table
 tiếp đến
 ```
 php artisan db:seed
+```
 
 ![alt](https://github.com/Minh292/myWebN09/blob/main/images/129.png)
+
 ## User Story 10: CRUD 
 CRUD operations are the basic functions for interacting with data in a database:
 
