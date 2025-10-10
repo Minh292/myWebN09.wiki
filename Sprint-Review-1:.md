@@ -341,3 +341,56 @@ function loadData() {
     <button type="submit">Lưu</button>
 </form>
 ```
+
+## User Story 14:
+1. Khái niệm
+API GET được dùng để lấy dữ liệu từ server mà không làm thay đổi dữ liệu gốc. Trong Laravel, GET thường được sử dụng để hiển thị danh sách, chi tiết bản ghi hoặc gọi dữ liệu từ dịch vụ ngoài như Aiven API.
+
+```
+use Illuminate\Support\Facades\Http;
+
+class AivenController extends Controller
+{
+    public function getServices()
+    {
+        $response = Http::withToken(env('AIVEN_API_TOKEN'))
+            ->get('https://api.aiven.io/v1/project/' . env('AIVEN_DEFAULT_PROJECT') . '/services');
+
+        $data = $response->json();
+        return response()->json($data);
+    }
+}
+```
+Route:
+```
+Route::get('/aiven/services', [AivenController::class, 'getServices']);
+```
+
+2.Test API
+Mục đích:
+
+Kiểm tra và xác nhận các API hoạt động đúng, trả về dữ liệu chính xác, và đảm bảo tính ổn định của hệ thống.
+Việc test API giúp phát hiện lỗi sớm trước khi tích hợp vào frontend hoặc deploy.
+
++ Thunder Client (Visual Studio Code)
+
+Là extension gọn nhẹ tích hợp ngay trong VS Code.
+
+Cho phép gửi yêu cầu GET, POST, PUT, DELETE trực tiếp trong môi trường code.
+
+Thuận tiện cho lập trình viên khi phát triển Laravel API mà không cần mở phần mềm ngoài.
+
+
++ Postman
+
+Là công cụ chuyên nghiệp, mạnh mẽ hơn để quản lý, test và tự động hóa API.
+
+Hỗ trợ lưu collections, chạy nhiều request cùng lúc và tạo test script.
+
+
++Talend API Tester
+
+Là tiện ích mở rộng của Chrome (hoặc ứng dụng desktop).
+
+Dễ sử dụng, trực quan, phù hợp khi chỉ cần kiểm tra nhanh phản hồi API.
+
