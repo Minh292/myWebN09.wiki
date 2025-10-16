@@ -6,21 +6,20 @@ OK
 
 # The 2nd Sprint Tasks:
 ## User Story 1: 
-The goal was to understand the foundational syntax of PHP and its usage in writing dynamic and efficient PHP code.
+Mục tiêu là hiểu cú pháp cơ bản của PHP và cách sử dụng nó trong việc viết mã PHP động và hiệu quả.
++ Các điểm chính được đề cập:
 
-+ Key Points Covered:
+- Thẻ PHP: Mã PHP được đặt trong thẻ <?php ?> và <?= ?> cho cú pháp echo ngắn.
 
-   - PHP Tags: PHP code is enclosed within <?php ?> tags, and <?= ?> for short echo syntax.
+- Biến: Biến trong PHP bắt đầu bằng ký hiệu $, theo sau là tên biến.
 
-   - Variables: Variables in PHP begin with the $ symbol, followed by the variable name.
+- Câu lệnh & Dấu chấm phẩy: Câu lệnh PHP kết thúc bằng dấu chấm phẩy (;), báo hiệu kết thúc một lệnh.
 
-   - Statements & Semicolons: PHP statements end with semicolons (;), signaling the end of an instruction.
+- Kiểu dữ liệu: PHP hỗ trợ nhiều kiểu dữ liệu, bao gồm chuỗi, số nguyên, boolean, mảng và đối tượng.
 
-   - Data Types: PHP supports a variety of data types, including strings, integers, booleans, arrays, and objects.
+- Cấu trúc điều khiển: Câu lệnh if-else, vòng lặp (for, while, foreach) và câu lệnh switch cũng đã được thảo luận.
 
-   - Control Structures: If-else, loops (for, while, foreach), and switch statements were also discussed.
-
-   - Functions: Functions are defined using the function keyword followed by a name and parentheses for parameters.
+- Hàm: Hàm được định nghĩa bằng từ khóa function, theo sau là tên và dấu ngoặc đơn cho tham số.
 
 ```
 <?php
@@ -49,29 +48,28 @@ class testController extends Controller
 }
 ```
 
-+ Review Outcome: The user story was successfully completed. All the key elements of PHP syntax were clearly understood, including variables, operators, loops, and control structures.
-php Syntax
++ Kết quả đánh giá: Câu chuyện người dùng đã được hoàn thành thành công. Tất cả các yếu tố chính của cú pháp PHP đều được hiểu rõ ràng, bao gồm biến, toán tử, vòng lặp và cấu trúc điều khiển.
+Cú pháp php
+
 
 ## User Story 2:
+php programming control
+Mục tiêu của câu chuyện người dùng này là khám phá cách PHP quản lý luồng chương trình, bao gồm các vòng lặp, câu lệnh điều kiện và điều khiển hàm.
++ Các điểm chính được đề cập:
 
-php programming Control
-The goal of this user story was to explore how PHP manages program flow, including loops, conditional statements, and function control.
+- Câu lệnh If: Được sử dụng để thực thi mã dựa trên điều kiện.
 
-+ Key Points Covered:
+- Câu lệnh Switch Case: Một cấu trúc điều khiển cho phép phân nhánh nhiều hướng.
 
-  - If Statements: Used to execute code based on conditions.
+- Vòng lặp: Các vòng lặp như for, while và foreach được khám phá để thực hiện các tác vụ lặp lại.
 
-  - Switch Case: A control structure that allows multi-way branching.
+- Break & Continue: Các từ khóa này cho phép kiểm soát luồng vòng lặp, với break thoát khỏi vòng lặp và continue chuyển sang lần lặp tiếp theo.
 
-  - Loops: Loops like for, while, and foreach were explored to execute repetitive tasks.
+- Lệnh gọi hàm: Các hàm được thảo luận như một phương pháp chia nhỏ mã thành các phần có thể sử dụng lại, với câu lệnh return được sử dụng để xuất giá trị.
 
-  - Break & Continue: These keywords allow control over the flow of loops, with break exiting the loop and continue skipping to the next iteration.
++ Kết quả đánh giá: Bài tập đã hoàn thành thành công. Tất cả các khái niệm liên quan đến cấu trúc điều khiển trong PHP đã được đề cập một cách hiệu quả và hiểu biết về cách quản lý luồng điều khiển trong PHP đã được chứng minh.
 
-  - Function Calls: Functions were discussed as a method for breaking up code into reusable pieces, with the return statement used to output values.
-
-+ Review Outcome: The task was completed successfully. All concepts related to control structures in PHP were covered effectively, and understanding of how to manage control flow in PHP was demonstrated.
 ```
-
 <?php
 
 $age = 20;
@@ -88,21 +86,22 @@ if ($age >= 18) {
 ## User Story 3:
 
 Methods
-This user story focused on understanding PHP methods, which are essential for structuring and organizing code, particularly in object-oriented programming.
+Bài viết này tập trung vào việc tìm hiểu các phương thức PHP, vốn rất cần thiết cho việc cấu trúc và tổ chức mã, đặc biệt là trong lập trình hướng đối tượng.
 
-+ Key Points Covered:
++ Các điểm chính được đề cập:
 
-  - Defining Methods: Methods are functions defined inside classes in PHP and are used to define behaviors for objects.
+- Định nghĩa phương thức: Phương thức là các hàm được định nghĩa bên trong các lớp trong PHP và được sử dụng để định nghĩa hành vi cho các đối tượng.
 
-  - Public, Private, and Protected Methods: PHP supports different access modifiers for methods, allowing for the restriction or exposure of functionality.
+- Phương thức công khai, riêng tư và được bảo vệ: PHP hỗ trợ các bộ điều chỉnh truy cập khác nhau cho các phương thức, cho phép hạn chế hoặc công khai chức năng.
 
-  - Static Methods: Methods that belong to the class itself, rather than to instances of the class.
+- Phương thức tĩnh: Các phương thức thuộc về chính lớp đó, chứ không phải thuộc về các thể hiện của lớp.
 
-  - Constructor and Destructor: Special methods for initializing and cleaning up objects (__construct, __destruct).
+- Hàm xây dựng và Hàm hủy: Các phương thức đặc biệt để khởi tạo và dọn dẹp các đối tượng (__construct, __destruct).
 
-  _ Calling Methods: Methods are invoked using the object or the class name, depending on whether they are instance or static methods.
+_ Gọi phương thức: Các phương thức được gọi bằng cách sử dụng tên đối tượng hoặc tên lớp, tùy thuộc vào việc chúng là thể hiện hay phương thức tĩnh.
 
-+ Review Outcome: This user story was completed successfully. The concept of methods, including access modifiers and static methods, was well understood.
++ Kết quả đánh giá: Bài viết này đã hoàn thành thành công. Khái niệm về phương thức, bao gồm bộ điều chỉnh truy cập và phương thức tĩnh, đã được hiểu rõ.
+
 ```
 <?php
 class Calculator {
@@ -124,29 +123,28 @@ echo "Kết quả cộng: " . $calc->add(5, 3) . "<br>";
 // Gọi phương thức subtract
 echo "Kết quả trừ: " . $calc->subtract(5, 3);  // 
 ?>
-
 ```
 
 ## User Story 4: 
 
 Php in Web App Development
-This user story emphasized the role of PHP in the broader context of web application development.
+Câu chuyện người dùng này nhấn mạnh vai trò của PHP trong bối cảnh rộng hơn của việc phát triển ứng dụng web.
 
-+ Key Points Covered:
++ Các điểm chính được đề cập:
 
-  - Dynamic Content Generation: PHP is widely used to generate dynamic web pages by embedding PHP code within HTML.
+- Tạo nội dung động: PHP được sử dụng rộng rãi để tạo các trang web động bằng cách nhúng mã PHP vào HTML.
 
-  - Database Interaction: PHP works seamlessly with MySQL (or other databases) for CRUD operations (Create, Read, Update, Delete).
+- Tương tác cơ sở dữ liệu: PHP hoạt động liền mạch với MySQL (hoặc các cơ sở dữ liệu khác) cho các hoạt động CRUD (Tạo, Đọc, Cập nhật, Xóa).
 
-  - Sessions and Cookies: PHP handles user sessions and cookies, which are essential for maintaining state across page requests.
+- Phiên và Cookie: PHP xử lý các phiên và cookie của người dùng, những yếu tố cần thiết để duy trì trạng thái trên các yêu cầu trang.
 
-  - Handling Forms: PHP is used to process form data sent via GET or POST methods, including validation and saving to a database.
+- Xử lý biểu mẫu: PHP được sử dụng để xử lý dữ liệu biểu mẫu được gửi qua phương thức GET hoặc POST, bao gồm xác thực và lưu vào cơ sở dữ liệu.
 
-  - Security: PHP includes built-in functions for security, like filtering input, protecting against SQL injection, and using prepared statements.
+- Bảo mật: PHP bao gồm các hàm tích hợp cho bảo mật, chẳng hạn như lọc đầu vào, bảo vệ chống lại tấn công SQL injection và sử dụng các câu lệnh đã chuẩn bị.
 
-  - Frameworks: Tools like Laravel make PHP development even more efficient by offering features like routing, middleware, and ORM (Eloquent).
+- Các framework: Các công cụ như Laravel giúp việc phát triển PHP hiệu quả hơn nữa bằng cách cung cấp các tính năng như định tuyến, phần mềm trung gian và ORM (Eloquent).
 
-+ Review Outcome: This user story was successfully completed. PHP's role in web development was clearly understood, including its ability to create dynamic pages, interact with databases, and manage sessions.
++ Kết quả đánh giá: Câu chuyện người dùng này đã hoàn thành thành công. Vai trò của PHP trong phát triển web đã được hiểu rõ, bao gồm khả năng tạo các trang động, tương tác với cơ sở dữ liệu và quản lý phiên.
 ```
 <?php
 
@@ -191,19 +189,19 @@ Hệ thống quản lý cá nhân
              Hệ thống blockchain
              Quản trị viên
 
-# User Strong 5: Route
-## Route Introduction
+##  User Strong 5: Route
++Route Introduction
 Điều khiển / định tuyến bộ điều khiển (Contreller) thực hiện gửi dữ liệu ( Model) ra bộ hiển thị (view)
 
-# Khái niệm:
++ Khái niệm:
 - Controller là nơi xử lý logic giữa Route và View (hoặc Model).
 - Nhận request từ người dùng → xử lý → trả về response (HTML, JSON…).
 - Theo chuẩn OOP, Controller nên gọn, chia nhỏ logic ra các lớp Service nếu cần.
 
-# Luồng cơ bản:
++ Luồng cơ bản:
 Route → Controller → Model → View
 
-#Minh họa controller đặc sắc:
++Minh họa controller đặc sắc:
 
 Chức năng: Bệnh nhân cấp quyền truy cập hồ sơ y tế cho bác sĩ
 
@@ -245,19 +243,19 @@ class PermissionController extends Controller
 ```
 
 
-# User Story 6 : View
-1. Khái niệm
+## User Story 6 : View
++ Khái niệm
 
 View là phần giao diện người dùng — nơi hiển thị dữ liệu đã xử lý từ controller.
 
 Trong Laravel, view được viết bằng Blade Template (có cú pháp mở rộng từ HTML + PHP).
 
-2. Cấu trúc thư mục
++ Cấu trúc thư mục
 
 /resources/views/
 Ví dụ: resources/views/medical/index.blade.php
 
-3. Hiển thị dữ liệu từ controller
++ Hiển thị dữ liệu từ controller
 
 Ví dụ controller:
 
@@ -282,7 +280,7 @@ View nhận được biến $records và hiển thị:
 
 ```
 
-4. Tái sử dụng layout
++ Tái sử dụng layout
 
 Laravel hỗ trợ layout (master page):
 
@@ -309,7 +307,7 @@ Laravel hỗ trợ layout (master page):
 
 ```
 
-5. Giao tiếp Ajax (nâng cao)
++Giao tiếp Ajax (nâng cao)
 
 Kết hợp Vue.js hoặc jQuery để làm view động hơn (hiện đại hơn):
 
@@ -330,7 +328,7 @@ function loadData() {
 
 ```
 
-6. Form gửi dữ liệu (POST)
++ Form gửi dữ liệu (POST)
 
 ```
 
@@ -341,6 +339,136 @@ function loadData() {
     <button type="submit">Lưu</button>
 </form>
 ```
+
+## User Story 8: Model ( database ) 
+In software design, a Model refers to the data structure that represents the data you are working with in your application. It's a blueprint of the data entities that your application will interact with, and it usually maps to a table in a database (in a relational database). The Model encapsulates the business logic and data validation associated with the data.
+
+ + Example for your health system: A Patient model could represent a person who has health data, with attributes such as patient_id, name, birth_date, medical_history, etc.
+
+Model (Patient Model)
+
+```
+from flask_sqlalchemy import SQLAlchemy
+from datetime import datetime
+
+# Khởi tạo đối tượng SQLAlchemy
+db = SQLAlchemy()
+
+class Patient(db.Model):
+    __tablename__ = 'patients'  # Tên bảng trong cơ sở dữ liệu
+    
+    # Các cột trong bảng patients
+    patient_id = db.Column(db.Integer, primary_key=True)  # Khoá chính
+    name = db.Column(db.String(100), nullable=False)  # Tên bệnh nhân
+    birth_date = db.Column(db.Date, nullable=False)  # Ngày sinh
+    medical_history = db.Column(db.Text, nullable=True)  # Tiền sử bệnh lý (có thể null)
+    created_at = db.Column(db.DateTime, default=datetime.utcnow)  # Thời gian tạo bản ghi
+    
+    # Phương thức hiển thị chuỗi đại diện
+    def __repr__(self):
+        return f"<Patient {[self.name](http://self.name/)}>"
+    
+    # Phương thức khởi tạo (Constructor)
+    def __init__(self, name, birth_date, medical_history=None):
+        [self.name](http://self.name/) = name
+        self.birth_date = birth_date
+        self.medical_history = medical_history
+
+```
+![alt](https://github.com/Minh292/myWebN09/blob/main/images/1209.png)
+
+
+
+## User Story 9: ORM 
+ORM is a programming technique that allows developers to interact with a relational database using object-oriented programming (OOP) principles. Instead of writing raw SQL queries, developers can work with Python classes and objects, and the ORM library will handle the conversion to SQL under the hood.
+
+Popular ORM libraries: In Python, SQLAlchemy is a commonly used ORM tool for managing database interactions.
+
+ + Example for your system: When working with a Patient model, instead of writing SQL queries like SELECT * FROM patients, you can use the ORM to work with objects like patient.query.all().
+
+class ( Model)- Table (Database) Mapping
+### code 
+```
+php artisan key : generate
+php artisan migrate
+php artisan db: seed 
+```
+1. Patient Model
+```
+php artisan key: generate
+```
+2. patient_table
++ up
++ down
+```
+php artisan make:migration create_patients_table
+```
+3. cho dữ liệu vào trong DatabaseSeeder
+tiếp đến
+```
+php artisan db:seed
+```
+
+![alt](https://github.com/Minh292/myWebN09/blob/main/images/129.png)
+
+## User Story 10: CRUD 
+CRUD operations are the basic functions for interacting with data in a database:
+
+ + Create: Insert new records into the database.
+
+ + Read: Retrieve records from the database.
+
+ + Update: Modify existing records in the database.
+
+ + Delete: Remove records from the database.
+
+In the context of your health management system, CRUD operations would handle tasks like adding new patients, viewing patient data, updating records, and deleting old data (e.g., when a patient's record is no longer needed).
+
+ + Example Code for a Health Management System using ORM (SQLAlchemy)
+Let’s say you’re using Flask for the backend and SQLAlchemy as the ORM. Here's an example of how you might structure the code for the Patient model and CRUD operations.
+CRUD Operations (Using ORM)
+
+Create
+```
+def create_patient(name, birth_date, medical_history=None):
+    new_patient = Patient(name=name, birth_date=birth_date, medical_history=medical_history)
+    db.session.add(new_patient)
+    db.session.commit()
+    return new_patient
+```
+Read (Retrieve All Patients)
+```
+def get_all_patients():
+    return Patient.query.all()
+Read (Retrieve a Single Patient by ID)
+def get_patient_by_id(patient_id):
+    return Patient.query.get(patient_id)
+```
+Update (Modify Patient Data)
+```
+def update_patient(patient_id, name=None, birth_date=None, medical_history=None):
+    patient = Patient.query.get(patient_id)
+    if patient:
+        if name:
+            [patient.name](http://patient.name/) = name
+        if birth_date:
+            patient.birth_date = birth_date
+        if medical_history:
+            patient.medical_history = medical_history
+        db.session.commit()
+    return patient
+```
+Delete (Remove a Patient)
+```
+def delete_patient(patient_id):
+    patient = Patient.query.get(patient_id)
+    if patient:
+        db.session.delete(patient)
+        db.session.commit()
+    return patient
+```
+
+
 
 ## User Story 14:
 1. Khái niệm
@@ -394,3 +522,5 @@ Là tiện ích mở rộng của Chrome (hoặc ứng dụng desktop).
 
 Dễ sử dụng, trực quan, phù hợp khi chỉ cần kiểm tra nhanh phản hồi API.
 
+
+# ORM
